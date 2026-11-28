@@ -5,7 +5,7 @@ QARM II project, MSc in Finance, HEC Lausanne, autumn 2026.
 | | |
 |---|---|
 | **Live app** | https://YOUR-APP-NAME.streamlit.app |
-| **Repository** | https://github.com/Selimgr03/qarm2-fondation-lemanique |
+| **Repository** | https://github.com/Selimgr03/Project-QARM-GRP-C.git |
 | **Group C** | Selim Grar · Danny Al Fallouji · Diona Avdija |
 
 ## Dear Professor Divernois
