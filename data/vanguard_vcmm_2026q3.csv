@@ -1,0 +1,5 @@
+asset,vanguard_low,vanguard_high,vanguard_index,note
+US Large Cap,0.048,0.068,MSCI US Broad Market,broad US market (not large cap only)
+EAFE Equity,0.053,0.073,MSCI World ex-US,developed ex-US unhedged
+EM Equity,0.037,0.057,MSCI Emerging Markets,unhedged
+US High Yield,0.054,0.064,Bloomberg US High Yield Corporate,
